@@ -292,6 +292,11 @@ app.get("/", (req: Request, res: Response) => {
 	res.sendFile(path.join(__dirname, "..", "public", "index.html"))
 })
 
-server.listen(PORT, () => {
-	console.log(`Listening on port ${PORT}`)
-})
+// Only listen when run directly, so tests can import the server and listen on their own port
+if (require.main === module) {
+	server.listen(PORT, () => {
+		console.log(`Listening on port ${PORT}`)
+	})
+}
+
+export { app, server, io }

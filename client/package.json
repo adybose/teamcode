@@ -7,7 +7,9 @@
         "dev": "vite",
         "build": "tsc && vite build",
         "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
-        "preview": "vite preview --host 0.0.0.0"
+        "preview": "vite preview --host 0.0.0.0",
+        "test": "vitest run",
+        "test:watch": "vitest"
     },
     "dependencies": {
         "@uiw/codemirror-extensions-color": "^4.21.21",
@@ -59,6 +61,7 @@
         "tailwindcss": "^3.4.1",
         "ts-node": "^10.9.2",
         "typescript": "^5.4.5",
-        "vite": "^6.2.2"
+        "vite": "^6.2.2",
+        "vitest": "^3.2.7"
     }
 }
