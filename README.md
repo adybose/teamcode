@@ -91,6 +91,10 @@ You can view the live preview of the project [here](https://code-sync-live.verce
    ```bash
    http://localhost:5173/
    ```
+7. **Run the tests:**
+   ```bash
+   ./test.sh       # Runs the server and client test suites from the repo root
+   ```
 ### 🎥 Need help with the setup?
 👉 Watch [this video](https://youtu.be/zVHwOmU0aqo) for a step-by-step guide.
 ### Method 2: Docker Installation
