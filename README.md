@@ -74,8 +74,9 @@ You can view the live preview of the project [here](https://code-sync-live.verce
 
 4. **Install dependencies:**
    ```bash
-   npm install     # Run in both client and server directories
+   ./install.sh    # From the repo root: installs client and server dependencies
    ```
+   Or run `npm install` in both the client and server directories.
 5. **Start the servers:**
    Frontend:
    ```bash
